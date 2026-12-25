@@ -64,8 +64,28 @@ def test(link):
 
 with ThreadPoolExecutor(max_workers=200) as ex:
     results = [r for r in ex.map(test, nodes) if r]
-results.sort()
 print("alive", len(results))
+import ipaddress
+CF = [ipaddress.ip_network(c) for c in ["173.245.48.0/20","103.21.244.0/22","103.22.200.0/22","103.31.4.0/22","141.101.64.0/18","108.162.192.0/18","190.93.240.0/20","188.114.96.0/20","197.234.240.0/22","198.41.128.0/17","162.158.0.0/15","104.16.0.0/13","104.24.0.0/14","172.64.0.0/13","131.0.72.0/22"]]
+ASIA = ("JP", "SG", "HK", "TW", "KR", "日本", "新加坡", "香港", "台湾", "韩国", "东京", "大阪")
+def score(item):
+    ms, link = item
+    host, _ = host_port(link)
+    try:
+        if any(ipaddress.ip_address(host) in n for n in CF):
+            return -1000
+    except Exception:
+        pass
+    s = 0
+    name = urllib.parse.unquote(link)
+    if any(k in name for k in ASIA): s += 50
+    if link.startswith(("ss://", "trojan://")): s += 20
+    if "reality" in link: s += 20
+    if link.startswith("hysteria2://"): s += 10
+    s -= min(ms, 2000) / 100
+    return s
+results = [r for r in results if score(r) > -1000]
+results.sort(key=score, reverse=True)
 alive = [link for _, link in results[:80]]
 assert len(alive) >= 10, "too few alive nodes"
 
