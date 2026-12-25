@@ -44,7 +44,7 @@ jobs:
 
       - name: Collect proxies
         working-directory: aggregator-src
-        run: python -u subscribe/collect.py --all --overwrite --skip-captcha -t clash v2ray singbox
+        run: python -u subscribe/collect.py --all --overwrite --skip-captcha -p 5 -n 128 -d 3000 -t clash v2ray singbox
 
       - name: Publish subscriptions
         run: |
