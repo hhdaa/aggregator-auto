@@ -23,63 +23,8 @@ jobs:
       - name: Checkout this repo
         uses: actions/checkout@v4
 
-      - name: Merge public subscriptions
-        run: |
-          python3 - <<'PY'
-          import base64, os, urllib.request
-
-          SOURCES = [
-              "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt",
-              "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
-              "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-              "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
-              "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt",
-              "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
-          ]
-          PREFIXES = ("vmess://", "vless://", "trojan://", "ss://", "ssr://", "hysteria2://", "hy2://", "tuic://")
-
-          nodes, seen = [], set()
-          for url in SOURCES:
-              try:
-                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                  raw = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore").strip()
-              except Exception as e:
-                  print("skip", url, e)
-                  continue
-              text = raw
-              if "://" not in raw[:200]:
-                  try:
-                      text = base64.b64decode(raw + "=" * (-len(raw) % 4)).decode("utf-8", "ignore")
-                  except Exception:
-                      pass
-              count = 0
-              for line in text.splitlines():
-                  line = line.strip()
-                  if line.startswith(PREFIXES) and line not in seen:
-                      seen.add(line)
-                      nodes.append(line)
-                      count += 1
-              print(url, "->", count, "new nodes")
-
-          print("total nodes:", len(nodes))
-          assert len(nodes) >= 20, "too few nodes, abort"
-          os.makedirs("subscriptions", exist_ok=True)
-          with open("subscriptions/v2ray.txt", "w") as f:
-              f.write(base64.b64encode("\n".join(nodes).encode()).decode())
-
-          try:
-              req = urllib.request.Request(
-                  "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
-                  headers={"User-Agent": "Mozilla/5.0"},
-              )
-              clash = urllib.request.urlopen(req, timeout=60).read()
-              if len(clash) > 1000:
-                  with open("subscriptions/clash.yaml", "wb") as f:
-                      f.write(clash)
-                  print("clash.yaml saved", len(clash))
-          except Exception as e:
-              print("clash skip", e)
-          PY
+      - name: Merge, test and build subscriptions
+        run: python3 merge.py
 
       - name: Publish subscriptions
         run: |
