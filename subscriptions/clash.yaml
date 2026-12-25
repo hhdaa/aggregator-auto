@@ -1,289 +1,872 @@
 mixed-port: 7890
 allow-lan: false
 mode: rule
-log-level: warning
-ipv6: true
-dns:
-  enable: true
-  listen: 127.0.0.1:1053
-  ipv6: true
-  prefer-h3: false
-  enhanced-mode: fake-ip
-  fake-ip-range: 198.18.0.1/16
-  fake-ip-filter-mode: blacklist
-  fake-ip-filter:
-    - localhost
-    - +.localhost
-    - +.lan
-    - +.local
-    - +.home.arpa
-  use-hosts: true
-  use-system-hosts: true
-  respect-rules: true
-  default-nameserver:
-    - https://223.5.5.5/dns-query#DIRECT
-    - https://223.6.6.6/dns-query#DIRECT
-  proxy-server-nameserver:
-    - https://223.5.5.5/dns-query#DIRECT
-    - https://223.6.6.6/dns-query#DIRECT
-  direct-nameserver:
-    - https://223.5.5.5/dns-query#DIRECT
-    - https://doh.pub/dns-query#DIRECT
-  direct-nameserver-follow-policy: false
-  nameserver-policy:
-    geosite:cn:
-      - https://223.5.5.5/dns-query#DIRECT
-      - https://doh.pub/dns-query#DIRECT
-  nameserver:
-    - https://1.1.1.1/dns-query
-    - https://1.0.0.1/dns-query
+log-level: info
 proxies:
-  - type: vless
-    name: 停止更新，进群重新获取订阅
-    server: 130.17.13.115
+  - name: 'JP VLESS-27 | free-nodes'
+    type: 'vless'
+    server: '104.18.32.1'
     port: 443
-    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
     udp: true
+    uuid: '80594c83-d684-48e5-a5fc-ee08fcba622c'
     tls: true
-    servername: app-base-njw3ky.pages.dev
-    sni: app-base-njw3ky.pages.dev
-    skip-cert-verify: true
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
+    servername: 'vless.kingdudu.top'
+    network: 'ws'
     ws-opts:
-      path: /ws?ip=130.17.13.115:443
+      path: '/vless-cf-ws'
       headers:
-        Host: app-base-njw3ky.pages.dev
-  - type: vless
-    name: 电报群：t.me/vvkj11
-    server: 147.90.14.132
-    port: 443
-    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+        Host: 'vless.kingdudu.top'
+  - name: '🏳[www.v2nodes.com] vless- #1'
+    type: 'vless'
+    server: '104.18.109.147'
+    port: 2052
     udp: true
-    tls: true
-    servername: app-base-njw3ky.pages.dev
-    sni: app-base-njw3ky.pages.dev
-    skip-cert-verify: true
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
+    uuid: 'c29d39bd-92a4-45db-bb61-56013998617c'
+    network: 'ws'
     ws-opts:
-      path: /ws?ip=147.90.14.132:443
+      path: '/Telegram-XV2ry2?ed=2048'
       headers:
-        Host: app-base-njw3ky.pages.dev
-  - type: vless
-    name: 免费VPN：tt.vg/FJOE2Mm
-    server: 31.76.127.59
+        Host: 'www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+    type: 'vless'
+    server: '172.64.150.17'
     port: 443
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
     udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
     tls: true
-    servername: v9-eim.pages.dev
-    sni: v9-eim.pages.dev
-    skip-cert-verify: true
-    network: ws
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
     ws-opts:
-      path: /
-  - type: vless
-    name: 请加电报群防止失联
-    server: 43.170.8.95
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: true
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
+      path: '/fp=chrome'
       headers:
-        Host: jp3.yohototo.top
+        Host: 'xx.jimobenpao.com'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+    type: 'vless'
+    server: '172.66.0.172'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG #2'
+    type: 'vless'
+    server: '104.26.13.31'
+    port: 8080
+    udp: true
+    uuid: '3e06b1db-2efb-446e-ba2d-68850dfd2f9d'
+    network: 'ws'
+    ws-opts:
+      path: '/'
+      headers:
+        Host: 'bdfba-cool-tree-b580.v8fz4kbv.workers.dev'
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1627...'
+    type: 'ss'
+    server: '216.106.176.112'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] vless-'
+    type: 'vless'
+    server: '104.21.84.217'
+    port: 443
+    udp: true
+    uuid: '14288ba3-e8e7-4287-bd29-992eb1c40958'
+    tls: true
+    servername: 'ws.holograms.media'
+    network: 'ws'
+    ws-opts:
+      path: '/wsfp=chrome'
+      headers:
+        Host: 'ws.holograms.media'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+    type: 'vless'
+    server: '104.18.37.154'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+    type: 'ss'
+    server: '38.99.82.25'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+    type: 'vless'
+    server: '162.159.153.209'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '🇺🇸 美国 | USA'
+    type: 'vless'
+    server: '188.208.48.16'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    reality-opts:
+      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+      short-id: 'd4b7e8c1a9f2b3e5'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸 美国 | USA #1'
+    type: 'vless'
+    server: '188.208.48.16'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-4...'
+    type: 'vless'
+    server: '104.21.70.21'
+    port: 8080
+    udp: true
+    uuid: 'a8b1d666-d3ba-4b17-90c4-ba7514c74f78'
+    network: 'ws'
+    ws-opts:
+      path: '/xiron'
+      headers:
+        Host: 'xstack.mahanfixe.workers.dev'
+  - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+    type: 'trojan'
+    server: 'www.wto.org'
+    port: 8443
+    udp: true
+    password: 'ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f'
+    network: 'ws'
+    ws-opts:
+      path: '/'
+      headers:
+        Host: 'jiangjc.pages.dev'
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1538...'
+    type: 'ss'
+    server: '51.222.12.127'
+    port: 445
+    cipher: 'aes-256-gcm'
+    password: 'zDNVedRFPQexG9v'
+    udp: true
+  - name: '🇺🇸 美国4|@ripaojiedian'
+    type: 'vmess'
+    server: '188.208.49.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    servername: 'xmfhlpy.com'
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+    type: 'ss'
+    server: '178.93.212.117'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #3'
+    type: 'ss'
+    server: '178.93.212.198'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1625...'
+    type: 'ss'
+    server: '178.93.212.36'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+    type: 'vless'
+    server: 'www.hltv.org'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '美国4|@ripaojiedian'
+    type: 'vmess'
+    server: '188.208.49.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    servername: 'xmfhlpy.com'
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1626...'
+    type: 'ss'
+    server: '176.116.32.9'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #2'
+    type: 'ss'
+    server: '178.93.212.18'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+    type: 'ss'
+    server: '178.93.212.27'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+    type: 'ss'
+    server: '67.220.74.31'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇺🇸 美国 | USA #2'
+    type: 'vless'
+    server: 'us1.relaysurf.icu'
+    port: 8443
+    udp: true
+    uuid: '3a4a4cef-d1b9-4b7e-9f92-038208791fb9'
+    tls: true
+    servername: 'us1.relaysurf.icu'
+  - name: '美国4|@ripaojiedian #2'
+    type: 'vmess'
+    server: '188.208.49.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    servername: 'xmfhlpy.com'
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+    type: 'ss'
+    server: '178.93.212.153'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+    type: 'ss'
+    server: '178.93.212.72'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇮🇩[www.v2nodes.com] vless-ID-1...'
+    type: 'vless'
+    server: 'quasarzone.com'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+    type: 'ss'
+    server: '216.122.186.45'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇺🇸 美国 | USA #2'
+    type: 'vless'
+    server: 'us1.relaysurf.icu'
+    port: 8443
+    udp: true
+    uuid: '3a4a4cef-d1b9-4b7e-9f92-038208791fb9'
+    tls: true
+    servername: 'us1.relaysurf.icu'
+  - name: '🇨🇦[www.v2nodes.com] ss-CA-1626...'
+    type: 'ss'
+    server: '178.93.212.63'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-3...'
+    type: 'vless'
+    server: 'www.getlucky.com'
+    port: 443
+    udp: true
+    uuid: '7b102311-43fd-4e8f-877e-8090623c101d'
+    network: 'ws'
+    ws-opts:
+      path: '/Telegram🇨🇳 @WangCai2fp=chromesecurity=tls'
+      headers:
+        Host: 'vp60.cc.cd'
+  - name: '🇲🇽[www.v2nodes.com] ss-MX-1626...'
+    type: 'ss'
+    server: '151.242.20.27'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: 'US_speednode_0183'
+    type: 'vless'
+    server: '140.174.60.5'
+    port: 443
+    udp: true
+    uuid: '1fc77a9a-def5-4dd1-8700-d588f630190a'
+    tls: true
+    servername: 'www.cloudflare.com'
+  - name: '🇺🇸[www.v2nodes.com] vless-US-1...'
+    type: 'vless'
+    server: 'aws52-f20e.ir-learn.com'
+    port: 443
+    udp: true
+    uuid: '2818bf9f-edde-4fe2-aeb0-dd76ab33abb5'
+  - name: 'US_speednode_0187'
+    type: 'vless'
+    server: '108.181.14.35'
+    port: 443
+    udp: true
+    uuid: '0c537c79-8bf2-450b-a713-6cbe938df91c'
+    tls: true
+    servername: 'www.cloudflare.com'
+  - name: '美国|@ripaojiedian'
+    type: 'vless'
+    server: '172.235.51.71'
+    port: 443
+    udp: true
+    uuid: '3c17ead6-201a-4fba-8246-6327b911a1be'
+    tls: true
+    servername: 'itunes.apple.com'
+    reality-opts:
+      public-key: 'rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8'
+      short-id: '4bf84b30'
+    network: 'ws'
+    ws-opts:
+      path: '/ws'
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+    type: 'vless'
+    server: 'www.garmin.com'
+    port: 443
+    udp: true
+    uuid: '54a84681-99f5-4cff-b42a-832746b0877d'
+    tls: true
+    servername: 'xx.jimobenpao.com'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'xx.jimobenpao.com'
+  - name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+    type: 'vless'
+    server: '45.43.206.79'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    flow: 'xtls-rprx-vision'
+  - name: '美国|@ripaojiedian #2'
+    type: 'vless'
+    server: '172.235.51.71'
+    port: 443
+    udp: true
+    uuid: '3c17ead6-201a-4fba-8246-6327b911a1be'
+    tls: true
+    servername: 'itunes.apple.com'
+    network: 'ws'
+    ws-opts:
+      path: '/wsflow='
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+    type: 'ss'
+    server: '158.173.4.9'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '美国5|@ripaojiedian'
+    type: 'trojan'
+    server: '38.106.19.247'
+    port: 22301
+    udp: true
+    password: 'fa44af33-4a12-4967-838a-23cbf2c1b21f'
+    tls: true
+    servername: 'qwec35.sadmartini.com'
+  - name: '美国5|@ripaojiedian #2'
+    type: 'trojan'
+    server: '38.106.19.247'
+    port: 22301
+    udp: true
+    password: 'fa44af33-4a12-4967-838a-23cbf2c1b21f'
+  - name: '美国1|@ripaojiedian'
+    type: 'vless'
+    server: '172.233.129.172'
+    port: 443
+    udp: true
+    uuid: '40a4b915-5e6f-4316-9bb1-e899f30608e3'
+    tls: true
+    servername: 'itunes.apple.com'
+    reality-opts:
+      public-key: 'LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4'
+      short-id: '5818adc3'
+    network: 'ws'
+    ws-opts:
+      path: '/ws'
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '美国1|@ripaojiedian #2'
+    type: 'vless'
+    server: '172.233.129.172'
+    port: 443
+    udp: true
+    uuid: '40a4b915-5e6f-4316-9bb1-e899f30608e3'
+    tls: true
+    servername: 'itunes.apple.com'
+    network: 'ws'
+    ws-opts:
+      path: '/wsflow='
+      headers:
+        Host: 'itunes.apple.com'
+  - name: 'US VLESS-58 | free-nodes'
+    type: 'vless'
+    server: '107.172.214.195'
+    port: 443
+    udp: true
+    uuid: '2af77824-f83d-4f50-9dd0-560bb6e7cd45'
+    tls: true
+    servername: 'academy.nvidia.com'
+    reality-opts:
+      public-key: 'jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo'
+      short-id: ''
+    flow: 'xtls-rprx-vision'
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625...'
+    type: 'ss'
+    server: '172.99.190.13'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #3'
+    type: 'ss'
+    server: '172.99.190.64'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
+    type: 'ss'
+    server: '38.114.120.191'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+    type: 'ss'
+    server: '66.163.117.245'
+    port: 443
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'n87cM0Lv7Y3T'
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #1'
+    type: 'ss'
+    server: '149.7.16.30'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1602...'
+    type: 'ss'
+    server: '185.176.206.9'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #16'
+    type: 'ss'
+    server: '142.202.51.22'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+    type: 'ss'
+    server: '198.244.202.215'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #15'
+    type: 'ss'
+    server: '149.7.16.66'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1626...'
+    type: 'ss'
+    server: '158.173.134.9'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
+    type: 'ss'
+    server: '172.99.190.149'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1615...'
+    type: 'ss'
+    server: '38.114.120.221'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '未知 VLESS-22 | free-nodes'
+    type: 'vless'
+    server: '196.240.4.22'
+    port: 443
+    udp: true
+    uuid: '4c922a45-0f84-449e-8bc9-99d9e2b7cf06'
+    tls: true
+    servername: '4c922a45.ferrin.uk'
+  - name: '🇬🇧[www.v2nodes.com] ss-GB-1616...'
+    type: 'ss'
+    server: '198.244.201.129'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #14'
+    type: 'ss'
+    server: '172.99.189.142'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+    type: 'vless'
+    server: '62.210.91.2'
+    port: 23576
+    udp: true
+    uuid: '48ff2b70-e180-582f-8866-d9a2edeed5f5'
+  - name: '停止更新，进群重新获取订阅'
+    type: 'vless'
+    server: '130.17.13.115'
+    port: 443
+    udp: true
+    uuid: '92e8d9dc-8e3b-4f81-a278-d18c6bf1b962'
+    tls: true
+    servername: 'app-base-njw3ky.pages.dev'
+    network: 'ws'
+    ws-opts:
+      path: '/ws?ip=130.17.13.115:443'
+      headers:
+        Host: 'app-base-njw3ky.pages.dev'
+  - name: '🏳[www.v2nodes.com] ss- #6'
+    type: 'ss'
+    server: '64.204.147.180'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇩🇪 德国 | DEU'
+    type: 'vless'
+    server: '64.204.147.25'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    reality-opts:
+      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+      short-id: 'd4b7e8c1a9f2b3e5'
+    flow: 'xtls-rprx-vision'
+  - name: '🇩🇪 德国 | DEU #4'
+    type: 'vmess'
+    server: '64.204.147.161'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+  - name: '🇩🇪 德国 | DEU #7'
+    type: 'vmess'
+    server: '64.204.147.69'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+  - name: '🇩🇪 德国 | DEU #2'
+    type: 'vmess'
+    server: '64.204.147.53'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+  - name: '🇩🇪 德国 | DEU #3'
+    type: 'vmess'
+    server: '64.204.147.89'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+  - name: '美国 加州'
+    type: 'vmess'
+    server: '64.204.147.161'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    tls: true
+    servername: 'xmfhlpy.com'
+  - name: '🇳🇱[www.v2nodes.com] ss-NL-1389...'
+    type: 'ss'
+    server: '108.181.122.170'
+    port: 443
+    cipher: 'chacha20-ietf-poly1305'
+    password: 'CJmTCCx7Ltud'
+    udp: true
+  - name: '🇲🇩[www.v2nodes.com] ss-MD-1625...'
+    type: 'ss'
+    server: '158.173.196.73'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇲🇩[www.v2nodes.com] ss-MD-1626...'
+    type: 'ss'
+    server: '158.173.196.82'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #7'
+    type: 'ss'
+    server: '158.173.197.18'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+    type: 'ss'
+    server: '167.17.64.22'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🏳[www.v2nodes.com] ss- #13'
+    type: 'ss'
+    server: '23.162.152.22'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
+  - name: '🇫🇷[www.v2nodes.com] ss-FR-1625...'
+    type: 'ss'
+    server: '38.109.228.162'
+    port: 19999
+    cipher: 'aes-256-gcm'
+    password: 'ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4='
+    udp: true
 proxy-groups:
-  - name: 🚀 节点选择
+  - name: 节点选择
     type: select
     proxies:
-      - ♻️ 自动选择
-      - DIRECT
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-  - name: ♻️ 自动选择
+      - 自动测速
+      - 'JP VLESS-27 | free-nodes'
+      - '🏳[www.v2nodes.com] vless- #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+      - '🇸🇬[www.v2nodes.com] vless-SG #2'
+      - '🇺🇸[www.v2nodes.com] ss-US-1627...'
+      - '🏳[www.v2nodes.com] vless-'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+      - '🇺🇸 美国 | USA'
+      - '🇺🇸 美国 | USA #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-4...'
+      - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1538...'
+      - '🇺🇸 美国4|@ripaojiedian'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+      - '🏳[www.v2nodes.com] ss- #3'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625...'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+      - '美国4|@ripaojiedian'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626...'
+      - '🏳[www.v2nodes.com] ss- #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+      - '🇺🇸 美国 | USA #2'
+      - '美国4|@ripaojiedian #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+      - '🇮🇩[www.v2nodes.com] vless-ID-1...'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+      - '🇺🇸 美国 | USA #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1626...'
+      - '🇸🇬[www.v2nodes.com] vless-SG-3...'
+      - '🇲🇽[www.v2nodes.com] ss-MX-1626...'
+      - 'US_speednode_0183'
+      - '🇺🇸[www.v2nodes.com] vless-US-1...'
+      - 'US_speednode_0187'
+      - '美国|@ripaojiedian'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+      - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+      - '美国|@ripaojiedian #2'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+      - '美国5|@ripaojiedian'
+      - '美国5|@ripaojiedian #2'
+      - '美国1|@ripaojiedian'
+      - '美国1|@ripaojiedian #2'
+      - 'US VLESS-58 | free-nodes'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625...'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #3'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #1'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1602...'
+      - '🏳[www.v2nodes.com] ss- #16'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+      - '🏳[www.v2nodes.com] ss- #15'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1626...'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1615...'
+      - '未知 VLESS-22 | free-nodes'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1616...'
+      - '🏳[www.v2nodes.com] ss- #14'
+      - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+      - '停止更新，进群重新获取订阅'
+      - '🏳[www.v2nodes.com] ss- #6'
+      - '🇩🇪 德国 | DEU'
+      - '🇩🇪 德国 | DEU #4'
+      - '🇩🇪 德国 | DEU #7'
+      - '🇩🇪 德国 | DEU #2'
+      - '🇩🇪 德国 | DEU #3'
+      - '美国 加州'
+      - '🇳🇱[www.v2nodes.com] ss-NL-1389...'
+      - '🇲🇩[www.v2nodes.com] ss-MD-1625...'
+      - '🇲🇩[www.v2nodes.com] ss-MD-1626...'
+      - '🏳[www.v2nodes.com] ss- #7'
+      - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+      - '🏳[www.v2nodes.com] ss- #13'
+      - '🇫🇷[www.v2nodes.com] ss-FR-1625...'
+  - name: 自动测速
     type: url-test
-    proxies:
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
     url: http://www.gstatic.com/generate_204
     interval: 300
-    tolerance: 50
-  - name: 🌍 国外媒体
-    type: select
     proxies:
-      - 🚀 节点选择
-      - ♻️ 自动选择
-      - 🎯 全球直连
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-  - name: 📲 电报信息
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-  - name: Ⓜ️ 微软服务
-    type: select
-    proxies:
-      - 🎯 全球直连
-      - 🚀 节点选择
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-  - name: 🍎 苹果服务
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-  - name: 🎯 全球直连
-    type: select
-    proxies:
-      - DIRECT
-      - 🚀 节点选择
-      - ♻️ 自动选择
-  - name: 🛑 全球拦截
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🍃 应用净化
-    type: select
-    proxies:
-      - REJECT
-      - DIRECT
-  - name: 🐟 漏网之鱼
-    type: select
-    proxies:
-      - 🚀 节点选择
-      - 🎯 全球直连
-      - ♻️ 自动选择
-      - 停止更新，进群重新获取订阅
-      - 电报群：t.me/vvkj11
-      - 免费VPN：tt.vg/FJOE2Mm
-      - 请加电报群防止失联
-rule-providers:
-  LocalAreaNetwork:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
-    path: ./rules/LocalAreaNetwork.list
-    interval: 86400
-  BanAD:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
-    path: ./rules/BanAD.list
-    interval: 86400
-  BanProgramAD:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
-    path: ./rules/BanProgramAD.list
-    interval: 86400
-  GoogleCN:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
-    path: ./rules/GoogleCN.list
-    interval: 86400
-  SteamCN:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
-    path: ./rules/SteamCN.list
-    interval: 86400
-  Microsoft:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
-    path: ./rules/Microsoft.list
-    interval: 86400
-  Apple:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
-    path: ./rules/Apple.list
-    interval: 86400
-  ProxyMedia:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
-    path: ./rules/ProxyMedia.list
-    interval: 86400
-  Telegram:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
-    path: ./rules/Telegram.list
-    interval: 86400
-  ProxyLite:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
-    path: ./rules/ProxyLite.list
-    interval: 86400
-  ChinaDomain:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
-    path: ./rules/ChinaDomain.list
-    interval: 86400
-  ChinaCompanyIp:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
-    path: ./rules/ChinaCompanyIp.list
-    interval: 86400
+      - 'JP VLESS-27 | free-nodes'
+      - '🏳[www.v2nodes.com] vless- #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+      - '🇸🇬[www.v2nodes.com] vless-SG #2'
+      - '🇺🇸[www.v2nodes.com] ss-US-1627...'
+      - '🏳[www.v2nodes.com] vless-'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #3'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+      - '🇺🇸 美国 | USA'
+      - '🇺🇸 美国 | USA #1'
+      - '🇸🇬[www.v2nodes.com] vless-SG-4...'
+      - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1538...'
+      - '🇺🇸 美国4|@ripaojiedian'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+      - '🏳[www.v2nodes.com] ss- #3'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625...'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+      - '美国4|@ripaojiedian'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626...'
+      - '🏳[www.v2nodes.com] ss- #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
+      - '🇺🇸 美国 | USA #2'
+      - '美国4|@ripaojiedian #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+      - '🇮🇩[www.v2nodes.com] vless-ID-1...'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+      - '🇺🇸 美国 | USA #2'
+      - '🇨🇦[www.v2nodes.com] ss-CA-1626...'
+      - '🇸🇬[www.v2nodes.com] vless-SG-3...'
+      - '🇲🇽[www.v2nodes.com] ss-MX-1626...'
+      - 'US_speednode_0183'
+      - '🇺🇸[www.v2nodes.com] vless-US-1...'
+      - 'US_speednode_0187'
+      - '美国|@ripaojiedian'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+      - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+      - '美国|@ripaojiedian #2'
+      - '🇺🇸[www.v2nodes.com] ss-US-1626... #4'
+      - '美国5|@ripaojiedian'
+      - '美国5|@ripaojiedian #2'
+      - '美国1|@ripaojiedian'
+      - '美国1|@ripaojiedian #2'
+      - 'US VLESS-58 | free-nodes'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625...'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #3'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #4'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #5'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #1'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1602...'
+      - '🏳[www.v2nodes.com] ss- #16'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+      - '🏳[www.v2nodes.com] ss- #15'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1626...'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1625... #2'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1615...'
+      - '未知 VLESS-22 | free-nodes'
+      - '🇬🇧[www.v2nodes.com] ss-GB-1616...'
+      - '🏳[www.v2nodes.com] ss- #14'
+      - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+      - '停止更新，进群重新获取订阅'
+      - '🏳[www.v2nodes.com] ss- #6'
+      - '🇩🇪 德国 | DEU'
+      - '🇩🇪 德国 | DEU #4'
+      - '🇩🇪 德国 | DEU #7'
+      - '🇩🇪 德国 | DEU #2'
+      - '🇩🇪 德国 | DEU #3'
+      - '美国 加州'
+      - '🇳🇱[www.v2nodes.com] ss-NL-1389...'
+      - '🇲🇩[www.v2nodes.com] ss-MD-1625...'
+      - '🇲🇩[www.v2nodes.com] ss-MD-1626...'
+      - '🏳[www.v2nodes.com] ss- #7'
+      - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+      - '🏳[www.v2nodes.com] ss- #13'
+      - '🇫🇷[www.v2nodes.com] ss-FR-1625...'
 rules:
-  - DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
-  - RULE-SET,LocalAreaNetwork,🎯 全球直连
-  - RULE-SET,BanAD,🛑 全球拦截
-  - RULE-SET,BanProgramAD,🍃 应用净化
-  - RULE-SET,GoogleCN,🎯 全球直连
-  - RULE-SET,SteamCN,🎯 全球直连
-  - RULE-SET,Microsoft,Ⓜ️ 微软服务
-  - RULE-SET,Apple,🍎 苹果服务
-  - RULE-SET,ProxyMedia,🌍 国外媒体
-  - RULE-SET,Telegram,📲 电报信息
-  - RULE-SET,ProxyLite,🚀 节点选择
-  - RULE-SET,ChinaDomain,🎯 全球直连
-  - RULE-SET,ChinaCompanyIp,🎯 全球直连
-  - GEOIP,CN,🎯 全球直连
-  - MATCH,🐟 漏网之鱼
+  - MATCH,节点选择
