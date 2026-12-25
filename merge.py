@@ -79,7 +79,8 @@ def score(item):
     s = 0
     name = urllib.parse.unquote(link)
     if any(k in name for k in ASIA): s += 50
-    if link.startswith(("ss://", "trojan://")): s += 20
+    if link.startswith("ss://"): return -1000
+    if link.startswith(("trojan://", "vless://")): s += 20
     if "reality" in link: s += 20
     if link.startswith("hysteria2://"): s += 10
     s -= min(ms, 2000) / 100
