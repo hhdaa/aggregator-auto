@@ -148,7 +148,7 @@ def real_test(links, binary="./sing-box"):
         inbounds.append({"type": "socks", "tag": f"in-{idx}", "listen": "127.0.0.1", "listen_port": port})
         outbounds.append(o)
         rules.append({"inbound": [f"in-{idx}"], "outbound": o["tag"]})
-    cfg = {"log": {"level": "error"}, "inbounds": inbounds, "outbounds": outbounds,
+    cfg = {"log": {"level": "info", "output": "/tmp/sb.log"}, "inbounds": inbounds, "outbounds": outbounds,
            "route": {"rules": rules, "final": outbounds[0]["tag"]}}
     with open("/tmp/sb-test.json", "w") as f:
         json.dump(cfg, f)
@@ -160,10 +160,11 @@ def real_test(links, binary="./sing-box"):
         port = 21000 + idx
         start = time.time()
         try:
+            env = {k: v for k, v in os.environ.items() if "proxy" not in k.lower()}
             r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
                                 "--socks5-hostname", f"127.0.0.1:{port}",
                                 "--max-time", "8", "http://www.gstatic.com/generate_204"],
-                               capture_output=True, text=True, timeout=12)
+                               capture_output=True, text=True, timeout=12, env=env)
             if r.stdout.strip() == "204":
                 return (int((time.time() - start) * 1000), link)
         except Exception:
@@ -175,6 +176,12 @@ def real_test(links, binary="./sing-box"):
     finally:
         proc.send_signal(signal.SIGTERM)
     results.sort()
+    if not results:
+        try:
+            print("sing-box log tail:")
+            print("\n".join(open("/tmp/sb.log").read().splitlines()[-15:]))
+        except Exception as e:
+            print("no sb log", e)
     return results
 
 
