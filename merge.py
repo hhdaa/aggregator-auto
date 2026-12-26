@@ -87,24 +87,6 @@ def score(item):
     return s
 results = [r for r in results if score(r) > -1000]
 results.sort(key=score, reverse=True)
-candidates = [link for _, link in results[:160]]
-alive = candidates[:80]
-if os.path.exists("./sing-box"):
-    try:
-        passed = real_test(candidates, "./sing-box")
-        print("real-test passed", len(passed))
-        if len(passed) >= 10:
-            rank = {link: i for i, link in enumerate(candidates)}
-            passed.sort(key=lambda x: rank[x[1]] + x[0] / 50)
-            alive = [link for _, link in passed[:60]]
-    except Exception as e:
-        print("real-test error", e)
-assert len(alive) >= 10, "too few alive nodes"
-
-os.makedirs("subscriptions", exist_ok=True)
-with open("subscriptions/v2ray.txt", "w") as f:
-    f.write(base64.b64encode("\n".join(alive).encode()).decode())
-
 def outbound(link, tag):
     try:
         if link.startswith("vmess://"):
@@ -195,6 +177,25 @@ def real_test(links, binary="./sing-box"):
     results.sort()
     return results
 
+
+
+candidates = [link for _, link in results[:160]]
+alive = candidates[:80]
+if os.path.exists("./sing-box"):
+    try:
+        passed = real_test(candidates, "./sing-box")
+        print("real-test passed", len(passed))
+        if len(passed) >= 10:
+            rank = {link: i for i, link in enumerate(candidates)}
+            passed.sort(key=lambda x: rank[x[1]] + x[0] / 50)
+            alive = [link for _, link in passed[:60]]
+    except Exception as e:
+        print("real-test error", e)
+assert len(alive) >= 10, "too few alive nodes"
+
+os.makedirs("subscriptions", exist_ok=True)
+with open("subscriptions/v2ray.txt", "w") as f:
+    f.write(base64.b64encode("\n".join(alive).encode()).decode())
 
 # --- build clash.yaml from alive nodes ---
 def q(s):
