@@ -1,4 +1,4 @@
-import base64, json, os, socket, time, urllib.parse, urllib.request
+import base64, json, os, signal, socket, subprocess, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 SOURCES = [
@@ -87,12 +87,114 @@ def score(item):
     return s
 results = [r for r in results if score(r) > -1000]
 results.sort(key=score, reverse=True)
-alive = [link for _, link in results[:80]]
+candidates = [link for _, link in results[:160]]
+alive = candidates[:80]
+if os.path.exists("./sing-box"):
+    try:
+        passed = real_test(candidates, "./sing-box")
+        print("real-test passed", len(passed))
+        if len(passed) >= 10:
+            rank = {link: i for i, link in enumerate(candidates)}
+            passed.sort(key=lambda x: rank[x[1]] + x[0] / 50)
+            alive = [link for _, link in passed[:60]]
+    except Exception as e:
+        print("real-test error", e)
 assert len(alive) >= 10, "too few alive nodes"
 
 os.makedirs("subscriptions", exist_ok=True)
 with open("subscriptions/v2ray.txt", "w") as f:
     f.write(base64.b64encode("\n".join(alive).encode()).decode())
+
+def outbound(link, tag):
+    try:
+        if link.startswith("vmess://"):
+            c = json.loads(b64d(link[8:]))
+            o = {"type": "vmess", "tag": tag, "server": c["add"], "server_port": int(c["port"]),
+                 "uuid": c["id"], "security": c.get("scy") or "auto", "alter_id": int(c.get("aid", 0) or 0)}
+            if c.get("tls") == "tls":
+                o["tls"] = {"enabled": True, "server_name": c.get("sni") or c.get("host") or c["add"]}
+            if c.get("net") == "ws":
+                o["transport"] = {"type": "ws", "path": c.get("path") or "/",
+                                  "headers": {"Host": c.get("host") or c["add"]}}
+            return o
+        u = urllib.parse.urlparse(link)
+        qs = urllib.parse.parse_qs(u.query)
+        proto = link.split("://")[0]
+        if proto in ("vless", "trojan"):
+            o = {"type": proto, "tag": tag, "server": u.hostname, "server_port": u.port}
+            if proto == "vless":
+                o["uuid"] = urllib.parse.unquote(u.username)
+                if (qs.get("flow") or [""])[0]:
+                    o["flow"] = qs["flow"][0]
+            else:
+                o["password"] = urllib.parse.unquote(u.username)
+            sec = (qs.get("security") or [""])[0]
+            if sec in ("tls", "reality") or proto == "trojan":
+                tls = {"enabled": True, "server_name": (qs.get("sni") or [u.hostname])[0]}
+                if sec == "reality":
+                    tls["reality"] = {"enabled": True, "public_key": (qs.get("pbk") or [""])[0],
+                                      "short_id": (qs.get("sid") or [""])[0]}
+                    tls["utls"] = {"enabled": True, "fingerprint": (qs.get("fp") or ["chrome"])[0]}
+                o["tls"] = tls
+            t = (qs.get("type") or [""])[0]
+            if t == "ws":
+                o["transport"] = {"type": "ws", "path": (qs.get("path") or ["/"])[0],
+                                  "headers": {"Host": (qs.get("host") or [u.hostname])[0]}}
+            elif t == "grpc":
+                o["transport"] = {"type": "grpc", "service_name": (qs.get("serviceName") or [""])[0]}
+            return o
+        if proto in ("hysteria2", "hy2"):
+            return {"type": "hysteria2", "tag": tag, "server": u.hostname, "server_port": u.port,
+                    "password": urllib.parse.unquote(u.username),
+                    "tls": {"enabled": True, "server_name": (qs.get("sni") or [u.hostname])[0],
+                            "insecure": (qs.get("insecure") or ["0"])[0] == "1"}}
+    except Exception:
+        return None
+    return None
+
+def real_test(links, binary="./sing-box"):
+    cands = []
+    for i, link in enumerate(links):
+        o = outbound(link, f"out-{i}")
+        if o:
+            cands.append((i, link, o))
+    if not cands:
+        return []
+    inbounds, outbounds, rules = [], [], []
+    for idx, (i, link, o) in enumerate(cands):
+        port = 21000 + idx
+        inbounds.append({"type": "socks", "tag": f"in-{idx}", "listen": "127.0.0.1", "listen_port": port})
+        outbounds.append(o)
+        rules.append({"inbound": [f"in-{idx}"], "outbound": o["tag"]})
+    cfg = {"log": {"level": "error"}, "inbounds": inbounds, "outbounds": outbounds,
+           "route": {"rules": rules, "final": outbounds[0]["tag"]}}
+    with open("/tmp/sb-test.json", "w") as f:
+        json.dump(cfg, f)
+    proc = subprocess.Popen([binary, "run", "-c", "/tmp/sb-test.json"],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(3)
+    def check(idx_link):
+        idx, link = idx_link
+        port = 21000 + idx
+        start = time.time()
+        try:
+            r = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                                "--socks5-hostname", f"127.0.0.1:{port}",
+                                "--max-time", "8", "http://www.gstatic.com/generate_204"],
+                               capture_output=True, text=True, timeout=12)
+            if r.stdout.strip() == "204":
+                return (int((time.time() - start) * 1000), link)
+        except Exception:
+            pass
+        return None
+    try:
+        with ThreadPoolExecutor(max_workers=40) as ex:
+            results = [r for r in ex.map(check, [(i, c[1]) for i, c in enumerate(cands)]) if r]
+    finally:
+        proc.send_signal(signal.SIGTERM)
+    results.sort()
+    return results
+
 
 # --- build clash.yaml from alive nodes ---
 def q(s):
