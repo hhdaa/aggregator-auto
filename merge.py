@@ -152,8 +152,9 @@ def real_test(links, binary="./sing-box"):
            "route": {"rules": rules, "final": outbounds[0]["tag"]}}
     with open("/tmp/sb-test.json", "w") as f:
         json.dump(cfg, f)
+    errf = open("/tmp/sb-err.log", "w")
     proc = subprocess.Popen([binary, "run", "-c", "/tmp/sb-test.json"],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                            stdout=errf, stderr=errf)
     time.sleep(3)
     def check(idx_link):
         idx, link = idx_link
@@ -179,9 +180,9 @@ def real_test(links, binary="./sing-box"):
     if not results:
         try:
             print("sing-box log tail:")
-            print("\n".join(open("/tmp/sb.log").read().splitlines()[-15:]))
+            print("\n".join(open("/tmp/sb-err.log").read().splitlines()[-15:]))
         except Exception as e:
-            print("no sb log", e)
+            print("no sb log", e, "proc poll", proc.poll())
     return results
 
 
