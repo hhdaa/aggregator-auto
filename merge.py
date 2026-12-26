@@ -107,7 +107,7 @@ def outbound(link, tag):
             if proto == "vless":
                 o["uuid"] = urllib.parse.unquote(u.username)
                 if (qs.get("flow") or [""])[0]:
-                    o["flow"] = qs["flow"][0]
+                    o["flow"] = qs["flow"][0].replace("xtls-rprx-vision-udp443", "xtls-rprx-vision")
             else:
                 o["password"] = urllib.parse.unquote(u.username)
             sec = (qs.get("security") or [""])[0]
