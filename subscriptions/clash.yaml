@@ -3,61 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: '美国2|@ripaojiedian'
+  - name: '日本1|@ripaojiedian'
     type: 'vless'
-    server: '172.235.50.209'
+    server: '45.76.100.165'
     port: 443
     udp: true
-    uuid: '1d53bb9d-5c26-4706-b067-a09df0d22578'
+    uuid: '53427844-5ef5-4030-abbf-ec359c61e81d'
     tls: true
     servername: 'itunes.apple.com'
     reality-opts:
-      public-key: 'eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU'
-      short-id: '0c2ca327'
-    network: 'ws'
-    ws-opts:
-      path: '/ws'
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '🇷🇺 俄罗斯 | RUS'
-    type: 'vless'
-    server: '143.246.207.12'
-    port: 8443
-    udp: true
-    uuid: 'afb9a21c-f774-4a20-a594-34b846194854'
-    tls: true
-    servername: 'tg.aerthion.ru'
-    reality-opts:
-      public-key: 'JGhXGwr3nDHTevDIpkTWWUknvyayA-pPmyv8_BLPIk0'
-      short-id: '6164056fb5b6be'
-    flow: 'xtls-rprx-vision'
-  - name: '日本4|@ripaojiedian'
-    type: 'vless'
-    server: '139.162.91.247'
-    port: 443
-    udp: true
-    uuid: 'e7fed8d9-9f77-4057-a37c-c4e3c13f4d00'
-    tls: true
-    servername: 'itunes.apple.com'
-    reality-opts:
-      public-key: 'NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y'
-      short-id: '3237556a'
-    network: 'ws'
-    ws-opts:
-      path: '/ws'
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '日本2|@ripaojiedian'
-    type: 'vless'
-    server: '139.162.91.182'
-    port: 443
-    udp: true
-    uuid: 'b4ec7f6b-b41e-4018-9f76-19204e138db9'
-    tls: true
-    servername: 'itunes.apple.com'
-    reality-opts:
-      public-key: 'k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU'
-      short-id: 'db1a5f5e'
+      public-key: 'GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A'
+      short-id: '9dde1fdb'
     network: 'ws'
     ws-opts:
       path: '/ws'
@@ -79,6 +35,22 @@ proxies:
       path: '/ws'
       headers:
         Host: 'itunes.apple.com'
+  - name: '日本4|@ripaojiedian'
+    type: 'vless'
+    server: '139.162.91.247'
+    port: 443
+    udp: true
+    uuid: 'e7fed8d9-9f77-4057-a37c-c4e3c13f4d00'
+    tls: true
+    servername: 'itunes.apple.com'
+    reality-opts:
+      public-key: 'NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y'
+      short-id: '3237556a'
+    network: 'ws'
+    ws-opts:
+      path: '/ws'
+      headers:
+        Host: 'itunes.apple.com'
   - name: '日本5|@ripaojiedian'
     type: 'vless'
     server: '139.162.116.131'
@@ -90,22 +62,6 @@ proxies:
     reality-opts:
       public-key: 'ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU'
       short-id: '02c57647'
-    network: 'ws'
-    ws-opts:
-      path: '/ws'
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '日本1|@ripaojiedian'
-    type: 'vless'
-    server: '45.76.100.165'
-    port: 443
-    udp: true
-    uuid: '53427844-5ef5-4030-abbf-ec359c61e81d'
-    tls: true
-    servername: 'itunes.apple.com'
-    reality-opts:
-      public-key: 'GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A'
-      short-id: '9dde1fdb'
     network: 'ws'
     ws-opts:
       path: '/ws'
@@ -127,55 +83,78 @@ proxies:
       path: '/ws'
       headers:
         Host: 'itunes.apple.com'
-  - name: '🇭🇰 香港 | HKG'
+  - name: '🇰🇷 韩国 | KOR'
     type: 'vless'
-    server: '8.210.92.38'
+    server: '43.202.192.75'
     port: 443
     udp: true
-    uuid: '4fc9dc3d-0d57-49e7-9bc0-e323165241bf'
+    uuid: '09c7dca9-db0c-47ab-b653-f7aae52ec890'
     tls: true
-    servername: 'www.ebay.com'
+    servername: 'www.microsoft.com'
     reality-opts:
-      public-key: 'vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA'
-      short-id: 'd78318845237d9a9'
+      public-key: 'DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ'
+      short-id: '5de9fa4747c27016'
     flow: 'xtls-rprx-vision'
-  - name: '🇭🇰 香港 | HKG #2'
+  - name: '🇭🇰 香港 | HKG'
     type: 'vless'
-    server: '8.217.1.203'
+    server: '39.109.101.59'
     port: 8443
     udp: true
-    uuid: '8b17beac-b143-447d-aa68-14cbb121a602'
+    uuid: '938463b7-7a71-4d2a-872b-9db71009f440'
+    tls: true
+    servername: 'www.microsoft.com'
+    reality-opts:
+      public-key: 'gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg'
+      short-id: 'b23efa60'
+    flow: 'xtls-rprx-vision'
+  - name: '🇸🇬 新加坡 | SGP'
+    type: 'vless'
+    server: '18.136.202.250'
+    port: 443
+    udp: true
+    uuid: '627d2f8b-732f-4089-9288-9eb48b9d3a39'
     tls: true
     servername: 'www.apple.com'
     reality-opts:
-      public-key: '74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38'
-      short-id: '0bf55f64'
+      public-key: 'jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c'
+      short-id: '183dc5f4be0abfb8'
     flow: 'xtls-rprx-vision'
-  - name: '🇩🇪 德国 | DEU'
+  - name: '🇸🇬 新加坡 | SGP #2'
     type: 'vless'
-    server: 'starling.antiviruses.cc'
+    server: 'sg-sg-003.superfast-vpn.com'
     port: 443
     udp: true
-    uuid: '9079c417-1540-4e4f-b405-e63aa4df7842'
+    uuid: '8673eeae-6eb2-4161-bc64-eae476d74990'
     tls: true
-    servername: 'starling.antiviruses.cc'
+    servername: 'www.googletagmanager.com'
     reality-opts:
-      public-key: 'JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM'
-      short-id: '5483a67ef2a63f1a'
+      public-key: '_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY'
+      short-id: '2a51b55c'
     flow: 'xtls-rprx-vision'
   - name: '香港|@ripaojiedian'
     type: 'vless'
-    server: '191.223.39.187'
+    server: '191.223.39.205'
     port: 443
     udp: true
-    uuid: 'f64f5c6c-33bc-4009-b6de-981407bc2289'
+    uuid: 'b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01'
     tls: true
     servername: 'www.17173.com'
     reality-opts:
       public-key: 'pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM'
       short-id: 'c6b71ca78e0b8edf'
     flow: 'xtls-rprx-vision'
-  - name: '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-7...'
+    type: 'vless'
+    server: 'www.getlucky.com'
+    port: 443
+    udp: true
+    uuid: '7b102311-43fd-4e8f-877e-8090623c101d'
+    network: 'ws'
+    ws-opts:
+      path: '/Telegram🇨🇳 @WangCai2fp=chromesecurity=tls'
+      headers:
+        Host: 'vp60.cc.cd'
+  - name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
     type: 'vless'
     server: 'tool.toolfable.com'
     port: 443
@@ -225,71 +204,12 @@ proxies:
       path: '/wsflow='
       headers:
         Host: 'itunes.apple.com'
-  - name: '日本5|@ripaojiedian #2'
+  - name: '🇯🇵[www.v2nodes.com] vless-JP-1...'
     type: 'vless'
-    server: '139.162.116.131'
+    server: '23.175.24.62'
     port: 443
     udp: true
-    uuid: '97fd035c-1158-47f4-bc36-3f90f4e907fd'
-    tls: true
-    servername: 'itunes.apple.com'
-    network: 'ws'
-    ws-opts:
-      path: '/wsflow='
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '日本6|@ripaojiedian'
-    type: 'vless'
-    server: '152.69.201.51'
-    port: 15039
-    udp: true
-    uuid: 'd9863405-25e6-4359-8fe4-2d7856c3fb1c'
-    tls: true
-    servername: 'firefly-free-nodes.pages.dev'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'firefly-free-nodes.pages.dev'
-  - name: '日本|@ripaojiedian #2'
-    type: 'vless'
-    server: '45.76.207.73'
-    port: 443
-    udp: true
-    uuid: '3783733f-8317-4d34-bee1-c600ce1033e5'
-    tls: true
-    servername: 'itunes.apple.com'
-    network: 'ws'
-    ws-opts:
-      path: '/wsflow='
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '日本2|@ripaojiedian #2'
-    type: 'vless'
-    server: '139.162.91.182'
-    port: 443
-    udp: true
-    uuid: 'b4ec7f6b-b41e-4018-9f76-19204e138db9'
-    tls: true
-    servername: 'itunes.apple.com'
-    network: 'ws'
-    ws-opts:
-      path: '/wsflow='
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '日本6|@ripaojiedian #2'
-    type: 'vless'
-    server: '152.69.201.51'
-    port: 15039
-    udp: true
-    uuid: 'd9863405-25e6-4359-8fe4-2d7856c3fb1c'
-    tls: true
-    servername: 'firefly-free-nodes.pages.dev'
-    network: 'ws'
-    ws-opts:
-      path: '/flow='
-      headers:
-        Host: 'firefly-free-nodes.pages.dev'
+    uuid: 'f0c9d84f-f740-4652-9ebb-d9dcca00c69f'
   - name: '日本4|@ripaojiedian #2'
     type: 'vless'
     server: '139.162.91.247'
@@ -303,72 +223,98 @@ proxies:
       path: '/wsflow='
       headers:
         Host: 'itunes.apple.com'
-  - name: '🇰🇷[www.v2nodes.com] vless-KR-1...'
+  - name: '日本|@ripaojiedian #2'
     type: 'vless'
-    server: '152.69.226.63'
-    port: 25555
+    server: '45.76.207.73'
+    port: 443
     udp: true
-    uuid: '27c5483f-17f4-48ae-9a04-def53d88440d'
+    uuid: '3783733f-8317-4d34-bee1-c600ce1033e5'
+    tls: true
+    servername: 'itunes.apple.com'
+    network: 'ws'
+    ws-opts:
+      path: '/wsflow='
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '日本5|@ripaojiedian #2'
+    type: 'vless'
+    server: '139.162.116.131'
+    port: 443
+    udp: true
+    uuid: '97fd035c-1158-47f4-bc36-3f90f4e907fd'
+    tls: true
+    servername: 'itunes.apple.com'
+    network: 'ws'
+    ws-opts:
+      path: '/wsflow='
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '🇯🇵 日本 | JPN #1'
+    type: 'vless'
+    server: '35.78.169.69'
+    port: 443
+    udp: true
+    uuid: '0e32ff3b-6d67-45da-8846-2331f05b2bb8'
+    tls: true
+    servername: 'magic-c1j.pages.dev'
+    network: 'ws'
+    ws-opts:
+      path: '/fp=chrome'
+      headers:
+        Host: 'magic-c1j.pages.dev'
+  - name: '🇯🇵 日本 | JPN'
+    type: 'vless'
+    server: '35.78.169.69'
+    port: 443
+    udp: true
+    uuid: '0e32ff3b-6d67-45da-8846-2331f05b2bb8'
+    tls: true
+    servername: 'magic-c1j.pages.dev'
     network: 'ws'
     ws-opts:
       path: '/'
       headers:
-        Host: '152.69.226.63'
-  - name: '韩国|@ripaojiedian'
+        Host: 'magic-c1j.pages.dev'
+  - name: '🇰🇷 韩国 | KOR #2'
     type: 'vless'
-    server: '152.67.211.114'
-    port: 58337
+    server: '8.220.219.254'
+    port: 443
     udp: true
-    uuid: '92ab1244-9730-48d4-a899-2eb0619bd04f'
-    tls: true
-    servername: 'firefly-free-nodes-91k.pages.dev'
+    uuid: 'dc764d09-375d-4697-99cf-ffe6b3b01f96'
     network: 'ws'
     ws-opts:
-      path: '/'
+      path: '/ws'
       headers:
-        Host: 'firefly-free-nodes-91k.pages.dev'
-  - name: '韩国|@ripaojiedian #2'
+        Host: '8.220.219.254'
+  - name: '🇰🇷 韩国 | KOR #2'
     type: 'vless'
-    server: '152.67.211.114'
-    port: 58337
+    server: '8.220.219.254'
+    port: 443
     udp: true
-    uuid: '92ab1244-9730-48d4-a899-2eb0619bd04f'
-    tls: true
-    servername: 'firefly-free-nodes-91k.pages.dev'
+    uuid: 'dc764d09-375d-4697-99cf-ffe6b3b01f96'
     network: 'ws'
     ws-opts:
-      path: '/flow='
+      path: '/ws'
       headers:
-        Host: 'firefly-free-nodes-91k.pages.dev'
+        Host: '8.220.219.254'
+  - name: '🇰🇷 韩国 | KOR #3'
+    type: 'vless'
+    server: '43.202.192.75'
+    port: 443
+    udp: true
+    uuid: '09c7dca9-db0c-47ab-b653-f7aae52ec890'
+    tls: true
+    servername: 'www.microsoft.com'
+    flow: 'xtls-rprx-vision'
   - name: '🇭🇰 香港 | HKG #1'
     type: 'vless'
-    server: '8.210.92.38'
-    port: 443
-    udp: true
-    uuid: '4fc9dc3d-0d57-49e7-9bc0-e323165241bf'
-    tls: true
-    servername: 'www.ebay.com'
-    flow: 'xtls-rprx-vision'
-  - name: '🇭🇰 香港 | HKG #2'
-    type: 'vless'
-    server: '8.217.1.203'
+    server: '39.109.101.59'
     port: 8443
     udp: true
-    uuid: '8b17beac-b143-447d-aa68-14cbb121a602'
+    uuid: '938463b7-7a71-4d2a-872b-9db71009f440'
     tls: true
-    servername: 'www.apple.com'
+    servername: 'www.microsoft.com'
     flow: 'xtls-rprx-vision'
-  - name: '台湾2|@ripaojiedian'
-    type: 'trojan'
-    server: 'zephyr-tw1.bpca2026.top'
-    port: 443
-    udp: true
-    password: 'a8a9664f-4d98-49bd-8c61-be1d2af257e1'
-    network: 'ws'
-    ws-opts:
-      path: '/images'
-      headers:
-        Host: 'zephyr-tw1.bpca2026.top'
   - name: '韩国2|@ripaojiedian'
     type: 'vless'
     server: '124.57.36.207'
@@ -379,45 +325,31 @@ proxies:
     servername: 'firefly-free-nodes.pages.dev'
     network: 'ws'
     ws-opts:
-      path: '/'
+      path: '/flow='
       headers:
         Host: 'firefly-free-nodes.pages.dev'
-  - name: '🇹🇼 台湾2|@ripaojiedian'
-    type: 'trojan'
-    server: 'zephyr-tw1.bpca2026.top'
-    port: 443
-    udp: true
-    password: 'a8a9664f-4d98-49bd-8c61-be1d2af257e1'
-    network: 'ws'
-    ws-opts:
-      path: '/images'
-      headers:
-        Host: 'zephyr-tw1.bpca2026.top'
-  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  - name: '🇸🇬 新加坡 | SGP #3'
     type: 'vless'
-    server: '163.128.99.186'
+    server: '18.136.202.250'
     port: 443
     udp: true
-    uuid: '08e8f802-15b1-4874-8ed5-724a869a359e'
-  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-    type: 'vless'
-    server: '5.34.177.164'
-    port: 443
-    udp: true
-    uuid: 'ca678d26-5435-4d13-b378-06c4c3b070ff'
-  - name: '台湾2|@ripaojiedian #2'
-    type: 'trojan'
-    server: 'zephyr-tw1.bpca2026.top'
-    port: 443
-    udp: true
-    password: 'a8a9664f-4d98-49bd-8c61-be1d2af257e1'
+    uuid: '627d2f8b-732f-4089-9288-9eb48b9d3a39'
     tls: true
-    servername: 'zephyr-tw1.bpca2026.top'
+    servername: 'www.apple.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇰🇷[www.v2nodes.com] vless-KR'
+    type: 'vless'
+    server: '152.67.211.114'
+    port: 58337
+    udp: true
+    uuid: '92ab1244-9730-48d4-a899-2eb0619bd04f'
+    tls: true
+    servername: 'firefly-free-nodes-91k.pages.dev'
     network: 'ws'
     ws-opts:
-      path: '/images'
+      path: '/flow=fp=firefox'
       headers:
-        Host: 'zephyr-tw1.bpca2026.top'
+        Host: 'firefly-free-nodes-91k.pages.dev'
   - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
     type: 'vless'
     server: '138.2.102.168'
@@ -429,7 +361,7 @@ proxies:
       path: '/'
       headers:
         Host: '138.2.102.168'
-  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+  - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
     type: 'vless'
     server: '66.90.116.135'
     port: 443
@@ -437,6 +369,15 @@ proxies:
     uuid: '6b9aec02-7ea9-4760-bbfa-738341571e01'
     tls: true
     servername: 'www.apple.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇸🇬 新加坡 | SGP #2'
+    type: 'vless'
+    server: 'sg-sg-003.superfast-vpn.com'
+    port: 443
+    udp: true
+    uuid: '8673eeae-6eb2-4161-bc64-eae476d74990'
+    tls: true
+    servername: 'www.googletagmanager.com'
     flow: 'xtls-rprx-vision'
   - name: '🇸🇬[www.v2nodes.com] vless-SG-1...'
     type: 'vless'
@@ -456,15 +397,6 @@ proxies:
     tls: true
     servername: 'prem.pythoncdn.com'
     flow: 'xtls-rprx-vision'
-  - name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
-    type: 'vless'
-    server: 'prem-n1.go-cdn.dev'
-    port: 34038
-    udp: true
-    uuid: 'E236E279-7C1B-4A20-9AD6-DA0E067D0495'
-    tls: true
-    servername: 'prem.pythoncdn.com'
-    flow: 'xtls-rprx-vision-udp443-udp443'
   - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
     type: 'vless'
     server: 'specialforces.asia'
@@ -473,27 +405,6 @@ proxies:
     uuid: 'ced310d4-b55a-484a-a048-7d5151347c55'
     tls: true
     servername: 'm.zoom.us'
-  - name: '🇭🇰 香港 | HKG #3'
-    type: 'trojan'
-    server: '152.175.12.244'
-    port: 55619
-    udp: true
-    password: '02e79dc6-40ed-41f6-b810-1c59980da3fe'
-  - name: '🇭🇰 香港 | HKG #3'
-    type: 'trojan'
-    server: '152.175.12.244'
-    port: 55619
-    udp: true
-    password: '02e79dc6-40ed-41f6-b810-1c59980da3fe'
-  - name: '香港|@ripaojiedian #2'
-    type: 'vless'
-    server: '191.223.39.187'
-    port: 443
-    udp: true
-    uuid: 'f64f5c6c-33bc-4009-b6de-981407bc2289'
-    tls: true
-    servername: 'www.17173.com'
-    flow: 'xtls-rprx-vision'
   - name: '韩国2|@ripaojiedian #2'
     type: 'vless'
     server: '124.57.36.207'
@@ -504,9 +415,42 @@ proxies:
     servername: 'firefly-free-nodes.pages.dev'
     network: 'ws'
     ws-opts:
-      path: '/flow='
+      path: '/'
       headers:
         Host: 'firefly-free-nodes.pages.dev'
+  - name: '香港|@ripaojiedian #2'
+    type: 'vless'
+    server: '191.223.39.205'
+    port: 443
+    udp: true
+    uuid: 'b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01'
+    tls: true
+    servername: 'www.17173.com'
+    flow: 'xtls-rprx-vision'
+  - name: 'US VLESS-02 | free-nodes'
+    type: 'vless'
+    server: '47.251.172.5'
+    port: 443
+    udp: true
+    uuid: 'd37e011f-9db7-4a80-ad00-7ebdaf07a04e'
+    tls: true
+    servername: 'www.intel.com'
+    reality-opts:
+      public-key: 'mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs'
+      short-id: '8c83497c'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸 美国 | USA'
+    type: 'vless'
+    server: '38.246.235.82'
+    port: 2053
+    udp: true
+    uuid: '8e034402-8c46-486f-97fd-51d90b1e1fdd'
+    tls: true
+    servername: 'www.microsoft.com'
+    reality-opts:
+      public-key: 'W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE'
+      short-id: 'f8296be629de3832'
+    flow: 'xtls-rprx-vision'
   - name: '美国1|@ripaojiedian'
     type: 'vless'
     server: '172.235.58.87'
@@ -539,23 +483,7 @@ proxies:
       path: '/ws'
       headers:
         Host: 'itunes.apple.com'
-  - name: '美国3|@ripaojiedian'
-    type: 'vless'
-    server: '172.233.137.94'
-    port: 443
-    udp: true
-    uuid: '12977668-4261-42cb-b781-46cfa7f91689'
-    tls: true
-    servername: 'itunes.apple.com'
-    reality-opts:
-      public-key: 'iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU'
-      short-id: '9ff1b261'
-    network: 'ws'
-    ws-opts:
-      path: '/ws'
-      headers:
-        Host: 'itunes.apple.com'
-  - name: 'US VLESS-17 | free-nodes'
+  - name: 'US VLESS-19 | free-nodes'
     type: 'vless'
     server: '107.172.214.195'
     port: 443
@@ -567,7 +495,31 @@ proxies:
       public-key: 'jK8yu9AMtNQ4J_uKE1inAzJr6V5J4GNK3sAN6nZBbUo'
       short-id: ''
     flow: 'xtls-rprx-vision'
-  - name: '印度尼西亚+V2CROSS.COM'
+  - name: '🇺🇸 美国 | USA #2'
+    type: 'vless'
+    server: '216.36.104.172'
+    port: 443
+    udp: true
+    uuid: 'a28bb68e-eb8b-41b1-b6c8-5deaf2990752'
+    tls: true
+    servername: 'www.cloudflare.com'
+    reality-opts:
+      public-key: 'PNSruSTZOrwZuhZY_ZWqT4sZLa_21a7liLtXD3yd1i4'
+      short-id: 'a5a42e66edf5db1f'
+    flow: 'xtls-rprx-vision'
+  - name: '美国+华盛顿Cogent通信公司'
+    type: 'vless'
+    server: '38.91.106.78'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    reality-opts:
+      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+      short-id: 'd4b7e8c1a9f2b3e5'
+    flow: 'xtls-rprx-vision'
+  - name: 'US VLESS-01 | free-nodes'
     type: 'vless'
     server: '180.131.145.30'
     port: 443
@@ -581,18 +533,7 @@ proxies:
     flow: 'xtls-rprx-vision'
   - name: '🇳🇱 荷兰 | NLD'
     type: 'vless'
-    server: '50.7.41.108'
-    port: 443
-    udp: true
-    uuid: '4299cd99-9d22-4b24-a94a-70029f6e2922'
-    tls: true
-    servername: 'github.com'
-    reality-opts:
-      public-key: 'VhHFaxj11zH_Rvuj75R-OVyPsovv3X0e0cYTraA1Pk0'
-      short-id: 'ddcc74501e00b522'
-  - name: '🇳🇱 荷兰 | NLD #2'
-    type: 'vless'
-    server: '95.155.131.160'
+    server: '95.155.131.115'
     port: 52014
     udp: true
     uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
@@ -602,194 +543,44 @@ proxies:
       public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
       short-id: 'd4b7e8c1a9f2b3e5'
     flow: 'xtls-rprx-vision'
-  - name: '🇳🇱 荷兰 | NLD #3'
+  - name: '法国+AMEN网络'
     type: 'vless'
-    server: '95.155.131.133'
-    port: 52014
-    udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    tls: true
-    servername: 'cloudflare.com'
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
-    flow: 'xtls-rprx-vision'
-  - name: '美国+V2CROSS.COM'
-    type: 'vless'
-    server: '143.203.216.2'
-    port: 8443
-    udp: true
-    uuid: 'ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426'
-    tls: true
-    servername: 'max.ru'
-    reality-opts:
-      public-key: 'EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0'
-      short-id: 'ddb96e4b4dc953d5'
-    flow: 'xtls-rprx-vision'
-  - name: '美国+Xerox'
-    type: 'vless'
-    server: '13.141.36.136'
+    server: '85.10.147.85'
     port: 443
     udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
+    uuid: '159f66ab-622a-4760-9b41-3e4b6be8736f'
     tls: true
-    servername: 'fc82dfx.nl8.h1clayd.click'
+    servername: 'vk.ru'
     reality-opts:
-      public-key: 'dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw'
-      short-id: '7b2b1a14a6e0630d'
-  - name: '美国+Xerox #2'
-    type: 'vless'
-    server: '13.141.36.33'
-    port: 443
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    servername: '80cb66x.nl13.h1clayd.click'
-    reality-opts:
-      public-key: 'jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0'
-      short-id: 'f72d4a2c7cbbacb1'
-  - name: '🇳🇱 荷兰 | NLD #4'
-    type: 'vless'
-    server: '50.7.41.78'
-    port: 443
-    udp: true
-    uuid: 'b8268b48-dc57-44b7-9c27-c1baa65329af'
-    tls: true
-    servername: 'cloudflarestatus.com'
-    reality-opts:
-      public-key: '7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM'
-      short-id: 'b89bbfb5ea84da89'
-  - name: '🇧🇪 比利时 | BEL'
-    type: 'vless'
-    server: '164.37.224.249'
-    port: 443
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    servername: '80cb66x.nl13.h1clayd.click'
-    reality-opts:
-      public-key: 'jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0'
-      short-id: 'f72d4a2c7cbbacb1'
-  - name: '🇳🇱 荷兰 | NLD #5'
-    type: 'vless'
-    server: '50.7.41.145'
-    port: 443
-    udp: true
-    uuid: '23364fdf-72c7-4304-6e55-7b72c3c03964'
-    tls: true
-    servername: 'github.com'
-    reality-opts:
-      public-key: 'j25wlmu826IoiE_phKxTGbIaCAsqW6G4_MrI9zf34Hw'
-      short-id: '57aab0a6af9c3f4b'
-  - name: '🇩🇪 德国 | DEU #2'
-    type: 'vless'
-    server: '178.214.109.32'
-    port: 443
-    udp: true
-    uuid: '76e47424-5ecc-49ec-a257-b9ded7d6b214'
-    tls: true
-    servername: 's4z21lap4a.mail.ru'
-    reality-opts:
-      public-key: 'B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA'
-      short-id: '0ed870f4132c246b'
-    flow: 'xtls-rprx-vision'
-  - name: '🇳🇱 荷兰 | NLD #6'
-    type: 'vless'
-    server: '13.141.36.33'
-    port: 443
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    servername: '80cb66x.nl13.h1clayd.click'
-    reality-opts:
-      public-key: 'jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0'
-      short-id: 'f72d4a2c7cbbacb1'
-  - name: '🇳🇱 荷兰 | NLD #7'
-    type: 'vless'
-    server: '79.182.39.16'
-    port: 443
-    udp: true
-    uuid: 'cda0862a-0f87-4be9-8ed8-1d0c9e382839'
-    tls: true
-    servername: 'e60833x.nl7.h1clayd.click'
-    reality-opts:
-      public-key: 'jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q'
-      short-id: '2d2598d60447a967'
-  - name: '🇨🇭 瑞士 | CHE'
-    type: 'vless'
-    server: '178.83.209.16'
-    port: 52014
-    udp: true
-    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
-    tls: true
-    servername: 'cloudflare.com'
-    reality-opts:
-      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
-      short-id: 'd4b7e8c1a9f2b3e5'
+      public-key: '0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA'
+      short-id: '7c41e6ab7c162a95'
     flow: 'xtls-rprx-vision'
   - name: '🇵🇱 波兰 | POL'
     type: 'vless'
-    server: '151.115.89.11'
-    port: 6658
-    udp: true
-    uuid: '859b7d71-a9fc-4234-8e03-42eb876a170a'
-    tls: true
-    servername: 'utpn.com'
-    reality-opts:
-      public-key: 'jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM'
-      short-id: '8c01e365'
-    flow: 'xtls-rprx-vision'
-  - name: '🇸🇪 瑞典 | SWE'
-    type: 'vless'
-    server: '82.41.162.192'
+    server: '82.41.162.99'
     port: 443
     udp: true
-    uuid: '2fdf0aa3-2133-471b-a20e-c1abcf3fee74'
+    uuid: '8bb9eb74-b75c-42a5-8679-eec47e8169ec'
     tls: true
-    servername: 'ad3b88t.se5.h1clayd.shop'
+    servername: '19636dx.pl15.hollins.pics'
     reality-opts:
-      public-key: '9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM'
-      short-id: '72970fffa25bc747'
-    flow: 'xtls-rprx-vision'
-  - name: '🇵🇱 波兰 | POL #2'
+      public-key: 'ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM'
+      short-id: '466cbc3ae8aac71c'
+  - name: '美国+V2CROSS.COM'
     type: 'vless'
-    server: '151.115.89.179'
-    port: 7382
+    server: '135.126.114.57'
+    port: 9443
     udp: true
-    uuid: '859b7d71-a9fc-4234-8e03-42eb876a170a'
+    uuid: 'a5073f2f-980e-4692-9228-2a9b9612641a'
     tls: true
-    servername: 'nonhr.info'
+    servername: 'sirnichki.online'
     reality-opts:
-      public-key: 'jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM'
-      short-id: '8c01e365'
+      public-key: 'WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g'
+      short-id: '5df35bd583ca9bb0'
     flow: 'xtls-rprx-vision'
-  - name: '🇵🇱 波兰 | POL #3'
+  - name: '美国+V2CROSS.COM #2'
     type: 'vless'
-    server: '151.115.96.26'
-    port: 7252
-    udp: true
-    uuid: '859b7d71-a9fc-4234-8e03-42eb876a170a'
-    tls: true
-    servername: 'odiome.biz'
-    reality-opts:
-      public-key: 'jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM'
-      short-id: '8c01e365'
-    flow: 'xtls-rprx-vision'
-  - name: 'GB VLESS-03 | free-nodes'
-    type: 'vless'
-    server: '151.243.137.69'
-    port: 443
-    udp: true
-    uuid: '93cd0a98-d0f4-4d4b-87af-e026bdf3d131'
-    tls: true
-    servername: 'www.ubuntu.com'
-    reality-opts:
-      public-key: 'N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI'
-      short-id: '6e2db02bd362b772'
-    flow: 'xtls-rprx-vision'
-  - name: '🇬🇧 英国 | GBR'
-    type: 'vless'
-    server: '144.31.150.19'
+    server: '144.31.150.26'
     port: 443
     udp: true
     uuid: '06285b43-b428-4512-9e49-715154406d4a'
@@ -799,39 +590,151 @@ proxies:
       public-key: '9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww'
       short-id: '56cf3d9448b626bf'
     flow: 'xtls-rprx-vision'
+  - name: '🇩🇪 德国 | DEU'
+    type: 'vless'
+    server: '144.31.150.14'
+    port: 443
+    udp: true
+    uuid: '06285b43-b428-4512-9e49-715154406d4a'
+    tls: true
+    servername: 'fi-outgress.cdn.msemse.ru'
+    reality-opts:
+      public-key: '9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww'
+      short-id: '56cf3d9448b626bf'
+    flow: 'xtls-rprx-vision'
+  - name: 'GB VLESS-03 | free-nodes'
+    type: 'vless'
+    server: '144.31.150.26'
+    port: 443
+    udp: true
+    uuid: '06285b43-b428-4512-9e49-715154406d4a'
+    tls: true
+    servername: 'fi-outgress.cdn.msemse.ru'
+    reality-opts:
+      public-key: '9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww'
+      short-id: '56cf3d9448b626bf'
+    flow: 'xtls-rprx-vision'
+  - name: '🇩🇪 德国 | DEU #2'
+    type: 'vless'
+    server: '144.31.150.26'
+    port: 443
+    udp: true
+    uuid: '06285b43-b428-4512-9e49-715154406d4a'
+    tls: true
+    servername: 'fi-outgress.cdn.msemse.ru'
+    reality-opts:
+      public-key: '9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww'
+      short-id: '56cf3d9448b626bf'
+    flow: 'xtls-rprx-vision'
+  - name: 'GB VLESS-06 | free-nodes'
+    type: 'vless'
+    server: '207.210.103.16'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    reality-opts:
+      public-key: 'JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s'
+      short-id: 'd4b7e8c1a9f2b3e5'
+    flow: 'xtls-rprx-vision'
+  - name: '🇸🇦 SA_259'
+    type: 'vless'
+    server: '130.94.120.81'
+    port: 443
+    udp: true
+    uuid: '02889acc-ec94-4529-bb57-1ea9c0c82d92'
+    tls: true
+    servername: 'www.ubuntu.com'
+    reality-opts:
+      public-key: 'H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w'
+      short-id: 'bab903504066c4ca'
+    flow: 'xtls-rprx-vision'
   - name: '🇩🇪 德国 | DEU #3'
     type: 'vless'
-    server: 'r7.pythonmakemigreat.wiki'
-    port: 8443
+    server: 'static5.cnavippanel.com'
+    port: 6655
     udp: true
-    uuid: 'f8d52ece-fad4-478d-875d-df6eed3befa7'
+    uuid: '6ca382d7-4d2d-4982-8d1b-4152e5858761'
     tls: true
-    servername: 'cdn.study.golangwikito.cfd'
+    servername: 'tgju.org'
     reality-opts:
-      public-key: 'QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI'
-      short-id: '40a4b9403abe554c'
-  - name: '🇩🇪 德国 | DEU #4'
+      public-key: 'Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE'
+      short-id: '6ab3373ea7da156f'
+  - name: '伊朗+V2CROSS.COM'
     type: 'vless'
-    server: 'r9.pythonmakemigreat.wiki'
-    port: 8443
+    server: '176.12.79.55'
+    port: 443
     udp: true
-    uuid: 'f8d52ece-fad4-478d-875d-df6eed3befa7'
+    uuid: '991a2857-4944-42d7-b5da-cd62e102efee'
     tls: true
-    servername: 'stream.study.golangwikito.cfd'
+    servername: 'kz2.s812331.shop'
     reality-opts:
-      public-key: 'QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI'
-      short-id: ''
-  - name: '🇩🇪 德国 | DEU #5'
+      public-key: 'cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As'
+      short-id: 'a42edba9fd083572'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸 美国 | USA #3'
     type: 'vless'
-    server: 'r8.pythonmakemigreat.wiki'
-    port: 8443
+    server: 'areal6.greewebservices.ir'
+    port: 6465
     udp: true
-    uuid: 'f8d52ece-fad4-478d-875d-df6eed3befa7'
+    uuid: 'ecf027e7-32c3-4f86-8c09-8db9a4380d54'
     tls: true
-    servername: 'cdn.study.golangwikito.cfd'
+    servername: 'play.googleapis.com'
     reality-opts:
-      public-key: 'QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI'
-      short-id: ''
+      public-key: '28Tvzbpj_mQ0Qeiie7xMAOUKdc6-a4GlvPy7y_Ww_WM'
+      short-id: 'e3085d4fc679ba12'
+  - name: '🇳🇱 荷兰 | NLD #2'
+    type: 'vless'
+    server: '31691bg.nl19.velvetoak.icu'
+    port: 443
+    udp: true
+    uuid: 'b1bf111a-d45f-4529-8461-c97ff9896513'
+    tls: true
+    servername: '31691bg.nl19.velvetoak.icu'
+    reality-opts:
+      public-key: 'hEDeebXZg0sLXpfD3mXYxkQ4xD2ffv4dCRryiiYVAHk'
+      short-id: '86f4d56626be8838'
+  - name: '巴西+V2CROSS.COM'
+    type: 'vless'
+    server: '179.254.174.154'
+    port: 9471
+    udp: true
+    uuid: 'e619af60-043e-4636-878e-0add35e36791'
+    tls: true
+    servername: 'dzen.ru'
+    reality-opts:
+      public-key: 'FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik'
+      short-id: '7062de7476118c96'
+  - name: '🇺🇸US_44|3.2MB/s'
+    type: 'vless'
+    server: '2.27.197.1'
+    port: 443
+    udp: true
+    uuid: '3835ddf1-0858-47f9-9bf4-38e6b9db5aa2'
+    tls: true
+    servername: '1.1.1.1'
+  - name: '🇩🇪DE_1|2.5MB/s'
+    type: 'vless'
+    server: '90.98.13.151'
+    port: 443
+    udp: true
+    uuid: '0a78f93f-2fd9-4e98-af61-1f5f4c08dc21'
+    tls: true
+    servername: 'Www.office.net'
+  - name: 'US VLESS-04 | free-nodes'
+    type: 'vless'
+    server: '151.101.1.242'
+    port: 443
+    udp: true
+    uuid: '9b733a43-cf91-4ba0-bd76-6ca8b42e827a'
+    tls: true
+    servername: 'piracy-android.video-streams.org'
+    network: 'ws'
+    ws-opts:
+      path: '/ws'
+      headers:
+        Host: 'piracy-android.video-streams.org'
   - name: '🇩🇪[www.v2nodes.com] vless-DE-1...'
     type: 'vless'
     server: '45.135.235.1'
@@ -845,60 +748,132 @@ proxies:
       path: '/fp=chrome'
       headers:
         Host: 'permskiykray.click'
-  - name: '🇺🇸 美国 | USA'
+  - name: '🇸🇪SE_1|1.4MB/s'
     type: 'vless'
-    server: 'ridding-dreary.video-streams.org'
+    server: '198.202.24.70'
     port: 443
     udp: true
-    uuid: 'e7ea310f-da3c-4d5a-9b42-4d98e5a87309'
+    uuid: '8e45bf00-1479-42fc-93b4-2afea7940557'
     tls: true
-    servername: 'ridding-dreary.video-streams.org'
+    servername: 'api.sk33t.lol'
+  - name: '🇩🇪 德国 | DEU #4'
+    type: 'vless'
+    server: 'openai.com'
+    port: 2083
+    udp: true
+    uuid: '2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5'
+    tls: true
+    servername: 'mizan.testupload.ir'
+    network: 'ws'
+    ws-opts:
+      path: '/ghortangooleh'
+      headers:
+        Host: 'mizan.testupload.ir'
+  - name: 'US VLESS-05 | free-nodes'
+    type: 'vless'
+    server: 'minimize-evenness.cdn-content.com'
+    port: 443
+    udp: true
+    uuid: '72a258a9-281d-41ae-a9d9-2247064923e0'
+    tls: true
+    servername: 'minimize-evenness.cdn-content.com'
     network: 'ws'
     ws-opts:
       path: '/ws'
       headers:
-        Host: 'ridding-dreary.video-streams.org'
-  - name: '🇨🇦[www.v2nodes.com] vless-CA-1...'
+        Host: 'minimize-evenness.cdn-content.com'
+  - name: '🇩🇪 德国 | DEU #1'
     type: 'vless'
-    server: '178.93.212.106'
+    server: 'openai.com'
+    port: 2083
+    udp: true
+    uuid: '2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5'
+    tls: true
+    servername: 'mizan.testupload.ir'
+    network: 'ws'
+    ws-opts:
+      path: '/ghortangoolehfp=unsafe'
+      headers:
+        Host: 'mizan.testupload.ir'
+  - name: '🇺🇸US_48|1.2MB/s'
+    type: 'vless'
+    server: '146.75.41.242'
+    port: 443
+    udp: true
+    uuid: 'f2a7b23e-6ec3-432b-8381-5219d80f606f'
+    tls: true
+    servername: 'piracy-android.video-streams.org'
+    network: 'ws'
+    ws-opts:
+      path: '/wsfp=ios'
+      headers:
+        Host: 'piracy-android.video-streams.org'
+  - name: '🇺🇸US_50|2.6MB/s'
+    type: 'vless'
+    server: '146.75.41.242'
+    port: 443
+    udp: true
+    uuid: '7443ec9d-4ded-409b-ac14-a20328502c13'
+    tls: true
+    servername: 'adheres-scruple.quick-cdn.net'
+    network: 'ws'
+    ws-opts:
+      path: '/wsfp=chrome'
+      headers:
+        Host: 'adheres-scruple.quick-cdn.net'
+  - name: '🇺🇸US_49|1.8MB/s'
+    type: 'vless'
+    server: '146.75.41.242'
+    port: 443
+    udp: true
+    uuid: '6e03b469-ef2b-4679-9ded-af8800c3898e'
+    tls: true
+    servername: 'adheres-scruple.quick-cdn.net'
+    network: 'ws'
+    ws-opts:
+      path: '/wsfp=chrome'
+      headers:
+        Host: 'adheres-scruple.quick-cdn.net'
+  - name: '美国1|@ripaojiedian #2'
+    type: 'vless'
+    server: '172.235.58.87'
+    port: 443
+    udp: true
+    uuid: '6df7893d-5ea1-4f88-80ef-d95c7e19f319'
+    tls: true
+    servername: 'itunes.apple.com'
+    network: 'ws'
+    ws-opts:
+      path: '/wsflow='
+      headers:
+        Host: 'itunes.apple.com'
+  - name: '🇺🇸 美国 | USA #9'
+    type: 'vless'
+    server: '38.246.235.82'
+    port: 2053
+    udp: true
+    uuid: '8e034402-8c46-486f-97fd-51d90b1e1fdd'
+    tls: true
+    servername: 'www.microsoft.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸US_39|2.4MB/s'
+    type: 'vless'
+    server: '68.67.199.70'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    flow: 'xtls-rprx-vision-udp443'
+  - name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
+    type: 'vless'
+    server: '45.43.206.79'
     port: 52014
     udp: true
     uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
     tls: true
     servername: 'cloudflare.com'
     flow: 'xtls-rprx-vision'
-  - name: '🇺🇸 美国 | USA #2'
-    type: 'vless'
-    server: 'ridding-dreary.video-streams.org'
-    port: 443
-    udp: true
-    uuid: 'e7ea310f-da3c-4d5a-9b42-4d98e5a87309'
-    tls: true
-    servername: 'ridding-dreary.video-streams.org'
-    network: 'ws'
-    ws-opts:
-      path: '/wsfp=chrome'
-      headers:
-        Host: 'ridding-dreary.video-streams.org'
-  - name: '🇺🇸[www.v2nodes.com] vless-US-1...'
-    type: 'vless'
-    server: '129.146.20.52'
-    port: 52709
-    udp: true
-    uuid: '53f28446-c866-4e3a-ba8e-be9e888d90a8'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: '129.146.20.52'
-  - name: 'US_speednode_0187'
-    type: 'vless'
-    server: '108.181.14.35'
-    port: 443
-    udp: true
-    uuid: '0c537c79-8bf2-450b-a713-6cbe938df91c'
-    tls: true
-    servername: 'www.cloudflare.com'
   - name: '美国|@ripaojiedian #2'
     type: 'vless'
     server: '172.235.51.71'
@@ -912,214 +887,209 @@ proxies:
       path: '/wsflow='
       headers:
         Host: 'itunes.apple.com'
-  - name: '美国2|@ripaojiedian #2'
+  - name: '🇺🇸 美国 | USA #4'
     type: 'vless'
-    server: '172.235.50.209'
+    server: '23.27.245.207'
     port: 443
     udp: true
-    uuid: '1d53bb9d-5c26-4706-b067-a09df0d22578'
+    uuid: '82f959c3-f99f-4357-ab2b-f779e14e6676'
     tls: true
-    servername: 'itunes.apple.com'
-    network: 'ws'
-    ws-opts:
-      path: '/wsflow='
-      headers:
-        Host: 'itunes.apple.com'
-  - name: '美国5|@ripaojiedian'
+    servername: '23.27.245.207.sslip.io'
+    flow: 'xtls-rprx-vision'
+  - name: '🇨🇦[www.v2nodes.com] vless-CA-1...'
     type: 'vless'
-    server: '47.77.185.194'
+    server: '178.93.212.106'
+    port: 52014
+    udp: true
+    uuid: '652c1a22-1b2a-42f0-8b01-16de5ca99da3'
+    tls: true
+    servername: 'cloudflare.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸 美国 | USA #13'
+    type: 'vless'
+    server: '216.36.104.172'
     port: 443
     udp: true
-    uuid: '92ab1244-9730-48d4-a899-2eb0619bd04f'
+    uuid: 'a28bb68e-eb8b-41b1-b6c8-5deaf2990752'
     tls: true
-    servername: 'firefly-free-nodes-91k.pages.dev'
-    network: 'ws'
-    ws-opts:
-      path: '/'
-      headers:
-        Host: 'firefly-free-nodes-91k.pages.dev'
-  - name: '美国5|@ripaojiedian #2'
+    servername: 'www.cloudflare.com'
+    flow: 'xtls-rprx-vision'
+  - name: '🇺🇸 美国 | USA #6'
     type: 'vless'
-    server: '47.77.185.194'
+    server: '23.27.245.207'
     port: 443
     udp: true
-    uuid: '92ab1244-9730-48d4-a899-2eb0619bd04f'
+    uuid: '82f959c3-f99f-4357-ab2b-f779e14e6676'
     tls: true
-    servername: 'firefly-free-nodes-91k.pages.dev'
-    network: 'ws'
-    ws-opts:
-      path: '/flow='
-      headers:
-        Host: 'firefly-free-nodes-91k.pages.dev'
+    servername: '23.27.245.207.sslip.io'
+    flow: 'xtls-rprx-vision'
 proxy-groups:
   - name: 节点选择
     type: select
     proxies:
       - 自动测速
-      - '美国2|@ripaojiedian'
-      - '🇷🇺 俄罗斯 | RUS'
-      - '日本4|@ripaojiedian'
-      - '日本2|@ripaojiedian'
-      - '日本3|@ripaojiedian'
-      - '日本5|@ripaojiedian'
       - '日本1|@ripaojiedian'
+      - '日本3|@ripaojiedian'
+      - '日本4|@ripaojiedian'
+      - '日本5|@ripaojiedian'
       - '日本|@ripaojiedian'
+      - '🇰🇷 韩国 | KOR'
       - '🇭🇰 香港 | HKG'
-      - '🇭🇰 香港 | HKG #2'
-      - '🇩🇪 德国 | DEU'
+      - '🇸🇬 新加坡 | SGP'
+      - '🇸🇬 新加坡 | SGP #2'
       - '香港|@ripaojiedian'
-      - '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+      - '🇸🇬[www.v2nodes.com] vless-SG-7...'
+      - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
       - '🇸🇬[www.v2nodes.com] trojan-SG-...'
       - '日本1|@ripaojiedian #2'
       - '日本3|@ripaojiedian #2'
-      - '日本5|@ripaojiedian #2'
-      - '日本6|@ripaojiedian'
-      - '日本|@ripaojiedian #2'
-      - '日本2|@ripaojiedian #2'
-      - '日本6|@ripaojiedian #2'
+      - '🇯🇵[www.v2nodes.com] vless-JP-1...'
       - '日本4|@ripaojiedian #2'
-      - '🇰🇷[www.v2nodes.com] vless-KR-1...'
-      - '韩国|@ripaojiedian'
-      - '韩国|@ripaojiedian #2'
+      - '日本|@ripaojiedian #2'
+      - '日本5|@ripaojiedian #2'
+      - '🇯🇵 日本 | JPN #1'
+      - '🇯🇵 日本 | JPN'
+      - '🇰🇷 韩国 | KOR #2'
+      - '🇰🇷 韩国 | KOR #2'
+      - '🇰🇷 韩国 | KOR #3'
       - '🇭🇰 香港 | HKG #1'
-      - '🇭🇰 香港 | HKG #2'
-      - '台湾2|@ripaojiedian'
       - '韩国2|@ripaojiedian'
-      - '🇹🇼 台湾2|@ripaojiedian'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-      - '台湾2|@ripaojiedian #2'
+      - '🇸🇬 新加坡 | SGP #3'
+      - '🇰🇷[www.v2nodes.com] vless-KR'
       - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+      - '🇸🇬 新加坡 | SGP #2'
       - '🇸🇬[www.v2nodes.com] vless-SG-1...'
       - '🇭🇰[www.v2nodes.com] vless-HK-1...'
-      - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
       - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-      - '🇭🇰 香港 | HKG #3'
-      - '🇭🇰 香港 | HKG #3'
-      - '香港|@ripaojiedian #2'
       - '韩国2|@ripaojiedian #2'
+      - '香港|@ripaojiedian #2'
+      - 'US VLESS-02 | free-nodes'
+      - '🇺🇸 美国 | USA'
       - '美国1|@ripaojiedian'
       - '美国|@ripaojiedian'
-      - '美国3|@ripaojiedian'
-      - 'US VLESS-17 | free-nodes'
-      - '印度尼西亚+V2CROSS.COM'
-      - '🇳🇱 荷兰 | NLD'
-      - '🇳🇱 荷兰 | NLD #2'
-      - '🇳🇱 荷兰 | NLD #3'
-      - '美国+V2CROSS.COM'
-      - '美国+Xerox'
-      - '美国+Xerox #2'
-      - '🇳🇱 荷兰 | NLD #4'
-      - '🇧🇪 比利时 | BEL'
-      - '🇳🇱 荷兰 | NLD #5'
-      - '🇩🇪 德国 | DEU #2'
-      - '🇳🇱 荷兰 | NLD #6'
-      - '🇳🇱 荷兰 | NLD #7'
-      - '🇨🇭 瑞士 | CHE'
-      - '🇵🇱 波兰 | POL'
-      - '🇸🇪 瑞典 | SWE'
-      - '🇵🇱 波兰 | POL #2'
-      - '🇵🇱 波兰 | POL #3'
-      - 'GB VLESS-03 | free-nodes'
-      - '🇬🇧 英国 | GBR'
-      - '🇩🇪 德国 | DEU #3'
-      - '🇩🇪 德国 | DEU #4'
-      - '🇩🇪 德国 | DEU #5'
-      - '🇩🇪[www.v2nodes.com] vless-DE-1...'
-      - '🇺🇸 美国 | USA'
-      - '🇨🇦[www.v2nodes.com] vless-CA-1...'
+      - 'US VLESS-19 | free-nodes'
       - '🇺🇸 美国 | USA #2'
-      - '🇺🇸[www.v2nodes.com] vless-US-1...'
-      - 'US_speednode_0187'
+      - '美国+华盛顿Cogent通信公司'
+      - 'US VLESS-01 | free-nodes'
+      - '🇳🇱 荷兰 | NLD'
+      - '法国+AMEN网络'
+      - '🇵🇱 波兰 | POL'
+      - '美国+V2CROSS.COM'
+      - '美国+V2CROSS.COM #2'
+      - '🇩🇪 德国 | DEU'
+      - 'GB VLESS-03 | free-nodes'
+      - '🇩🇪 德国 | DEU #2'
+      - 'GB VLESS-06 | free-nodes'
+      - '🇸🇦 SA_259'
+      - '🇩🇪 德国 | DEU #3'
+      - '伊朗+V2CROSS.COM'
+      - '🇺🇸 美国 | USA #3'
+      - '🇳🇱 荷兰 | NLD #2'
+      - '巴西+V2CROSS.COM'
+      - '🇺🇸US_44|3.2MB/s'
+      - '🇩🇪DE_1|2.5MB/s'
+      - 'US VLESS-04 | free-nodes'
+      - '🇩🇪[www.v2nodes.com] vless-DE-1...'
+      - '🇸🇪SE_1|1.4MB/s'
+      - '🇩🇪 德国 | DEU #4'
+      - 'US VLESS-05 | free-nodes'
+      - '🇩🇪 德国 | DEU #1'
+      - '🇺🇸US_48|1.2MB/s'
+      - '🇺🇸US_50|2.6MB/s'
+      - '🇺🇸US_49|1.8MB/s'
+      - '美国1|@ripaojiedian #2'
+      - '🇺🇸 美国 | USA #9'
+      - '🇺🇸US_39|2.4MB/s'
+      - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
       - '美国|@ripaojiedian #2'
-      - '美国2|@ripaojiedian #2'
-      - '美国5|@ripaojiedian'
-      - '美国5|@ripaojiedian #2'
+      - '🇺🇸 美国 | USA #4'
+      - '🇨🇦[www.v2nodes.com] vless-CA-1...'
+      - '🇺🇸 美国 | USA #13'
+      - '🇺🇸 美国 | USA #6'
   - name: 自动测速
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '美国2|@ripaojiedian'
-      - '🇷🇺 俄罗斯 | RUS'
-      - '日本4|@ripaojiedian'
-      - '日本2|@ripaojiedian'
-      - '日本3|@ripaojiedian'
-      - '日本5|@ripaojiedian'
       - '日本1|@ripaojiedian'
+      - '日本3|@ripaojiedian'
+      - '日本4|@ripaojiedian'
+      - '日本5|@ripaojiedian'
       - '日本|@ripaojiedian'
+      - '🇰🇷 韩国 | KOR'
       - '🇭🇰 香港 | HKG'
-      - '🇭🇰 香港 | HKG #2'
-      - '🇩🇪 德国 | DEU'
+      - '🇸🇬 新加坡 | SGP'
+      - '🇸🇬 新加坡 | SGP #2'
       - '香港|@ripaojiedian'
-      - '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+      - '🇸🇬[www.v2nodes.com] vless-SG-7...'
+      - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
       - '🇸🇬[www.v2nodes.com] trojan-SG-...'
       - '日本1|@ripaojiedian #2'
       - '日本3|@ripaojiedian #2'
-      - '日本5|@ripaojiedian #2'
-      - '日本6|@ripaojiedian'
-      - '日本|@ripaojiedian #2'
-      - '日本2|@ripaojiedian #2'
-      - '日本6|@ripaojiedian #2'
+      - '🇯🇵[www.v2nodes.com] vless-JP-1...'
       - '日本4|@ripaojiedian #2'
-      - '🇰🇷[www.v2nodes.com] vless-KR-1...'
-      - '韩国|@ripaojiedian'
-      - '韩国|@ripaojiedian #2'
+      - '日本|@ripaojiedian #2'
+      - '日本5|@ripaojiedian #2'
+      - '🇯🇵 日本 | JPN #1'
+      - '🇯🇵 日本 | JPN'
+      - '🇰🇷 韩国 | KOR #2'
+      - '🇰🇷 韩国 | KOR #2'
+      - '🇰🇷 韩国 | KOR #3'
       - '🇭🇰 香港 | HKG #1'
-      - '🇭🇰 香港 | HKG #2'
-      - '台湾2|@ripaojiedian'
       - '韩国2|@ripaojiedian'
-      - '🇹🇼 台湾2|@ripaojiedian'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-      - '台湾2|@ripaojiedian #2'
+      - '🇸🇬 新加坡 | SGP #3'
+      - '🇰🇷[www.v2nodes.com] vless-KR'
       - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-      - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+      - '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+      - '🇸🇬 新加坡 | SGP #2'
       - '🇸🇬[www.v2nodes.com] vless-SG-1...'
       - '🇭🇰[www.v2nodes.com] vless-HK-1...'
-      - '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
       - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-      - '🇭🇰 香港 | HKG #3'
-      - '🇭🇰 香港 | HKG #3'
-      - '香港|@ripaojiedian #2'
       - '韩国2|@ripaojiedian #2'
+      - '香港|@ripaojiedian #2'
+      - 'US VLESS-02 | free-nodes'
+      - '🇺🇸 美国 | USA'
       - '美国1|@ripaojiedian'
       - '美国|@ripaojiedian'
-      - '美国3|@ripaojiedian'
-      - 'US VLESS-17 | free-nodes'
-      - '印度尼西亚+V2CROSS.COM'
-      - '🇳🇱 荷兰 | NLD'
-      - '🇳🇱 荷兰 | NLD #2'
-      - '🇳🇱 荷兰 | NLD #3'
-      - '美国+V2CROSS.COM'
-      - '美国+Xerox'
-      - '美国+Xerox #2'
-      - '🇳🇱 荷兰 | NLD #4'
-      - '🇧🇪 比利时 | BEL'
-      - '🇳🇱 荷兰 | NLD #5'
-      - '🇩🇪 德国 | DEU #2'
-      - '🇳🇱 荷兰 | NLD #6'
-      - '🇳🇱 荷兰 | NLD #7'
-      - '🇨🇭 瑞士 | CHE'
-      - '🇵🇱 波兰 | POL'
-      - '🇸🇪 瑞典 | SWE'
-      - '🇵🇱 波兰 | POL #2'
-      - '🇵🇱 波兰 | POL #3'
-      - 'GB VLESS-03 | free-nodes'
-      - '🇬🇧 英国 | GBR'
-      - '🇩🇪 德国 | DEU #3'
-      - '🇩🇪 德国 | DEU #4'
-      - '🇩🇪 德国 | DEU #5'
-      - '🇩🇪[www.v2nodes.com] vless-DE-1...'
-      - '🇺🇸 美国 | USA'
-      - '🇨🇦[www.v2nodes.com] vless-CA-1...'
+      - 'US VLESS-19 | free-nodes'
       - '🇺🇸 美国 | USA #2'
-      - '🇺🇸[www.v2nodes.com] vless-US-1...'
-      - 'US_speednode_0187'
+      - '美国+华盛顿Cogent通信公司'
+      - 'US VLESS-01 | free-nodes'
+      - '🇳🇱 荷兰 | NLD'
+      - '法国+AMEN网络'
+      - '🇵🇱 波兰 | POL'
+      - '美国+V2CROSS.COM'
+      - '美国+V2CROSS.COM #2'
+      - '🇩🇪 德国 | DEU'
+      - 'GB VLESS-03 | free-nodes'
+      - '🇩🇪 德国 | DEU #2'
+      - 'GB VLESS-06 | free-nodes'
+      - '🇸🇦 SA_259'
+      - '🇩🇪 德国 | DEU #3'
+      - '伊朗+V2CROSS.COM'
+      - '🇺🇸 美国 | USA #3'
+      - '🇳🇱 荷兰 | NLD #2'
+      - '巴西+V2CROSS.COM'
+      - '🇺🇸US_44|3.2MB/s'
+      - '🇩🇪DE_1|2.5MB/s'
+      - 'US VLESS-04 | free-nodes'
+      - '🇩🇪[www.v2nodes.com] vless-DE-1...'
+      - '🇸🇪SE_1|1.4MB/s'
+      - '🇩🇪 德国 | DEU #4'
+      - 'US VLESS-05 | free-nodes'
+      - '🇩🇪 德国 | DEU #1'
+      - '🇺🇸US_48|1.2MB/s'
+      - '🇺🇸US_50|2.6MB/s'
+      - '🇺🇸US_49|1.8MB/s'
+      - '美国1|@ripaojiedian #2'
+      - '🇺🇸 美国 | USA #9'
+      - '🇺🇸US_39|2.4MB/s'
+      - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
       - '美国|@ripaojiedian #2'
-      - '美国2|@ripaojiedian #2'
-      - '美国5|@ripaojiedian'
-      - '美国5|@ripaojiedian #2'
+      - '🇺🇸 美国 | USA #4'
+      - '🇨🇦[www.v2nodes.com] vless-CA-1...'
+      - '🇺🇸 美国 | USA #13'
+      - '🇺🇸 美国 | USA #6'
 rules:
   - MATCH,节点选择
